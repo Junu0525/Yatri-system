@@ -1,0 +1,53 @@
+{
+  "guides": [
+    { "email": "rameshwari@example.com", "name": "Acharya Rameshwari", "phone": "9800000011", "langs": "Maithili, Sanskrit, Hindi", "bio": "Vivah Panchami rites and Mithila heritage parikrama.", "p": { "kind": "Vedic Purohit", "badge": "MITHILA TRADITION", "place": "Janakpur Dham • Mithila Kshetra", "specialty": "Vivah Panchami rites, Ramcharitmanas discourses, Mithila heritage parikrama", "dakshina": "Consecrated Seva Basis", "tradition": "Hindu", "region": "Madhesh", "type": "Purohit", "language": "Hindi", "escort": 1, "remote": 1, "availability": "Available Tomorrow" } },
+    { "email": "choden@example.com", "name": "Ani Choden Rinpoche", "phone": "9800000012", "langs": "Tibetan, English, Nepali", "bio": "Green Tara puja and butter lamp ceremonies.", "p": { "kind": "Monastic Buddhist Lama", "badge": "HIMALAYAN BUDDHIST NUN", "place": "Swayambhunath • Pharping Circuit", "specialty": "Green Tara puja, sacred meditation caves, 108 butter lamp prayer ceremonies", "dakshina": "Monastery Seva Offering", "tradition": "Buddhist", "region": "Bagmati", "type": "Lama", "language": "English", "escort": 1, "remote": 1, "availability": "Available Next Week" } },
+    { "email": "guide@demo.com", "p": { "kind": "Vedic Purohit", "badge": "HIMALAYAN PUROHIT", "place": "Muktinath Dham • Kagbeni Sar", "specialty": "Kagbeni Pitri Tarpana & Shraddha, 108 sacred spouts snan guide, satvik dining", "dakshina": "Standardized Pitri Rate", "tradition": "Hindu", "region": "Gandaki", "type": "Purohit", "language": "Hindi", "escort": 1, "remote": 1, "availability": "Available Tomorrow" } },
+    { "email": "pemba@example.com", "name": "Pemba Nuru Sherpa", "phone": "9800000014", "langs": "English, Nepali, Sherpa", "bio": "Acclimatisation pacing and sacred lake zero-waste protocol.", "p": { "kind": "Mountain Yatra Guide", "badge": "PILGRIM ESCORT", "place": "Gosainkunda • Langtang Alpine", "specialty": "Acclimatization pacing, portable pulse oximetry, sacred lake zero-waste protocol", "dakshina": "Fixed Trek Guideline", "tradition": "Mountain", "region": "Bagmati", "type": "Sherpa", "language": "English", "escort": 1, "remote": 0, "availability": "Available Next Week" } },
+    { "email": "shanti@example.com", "name": "Dr. Shanti Shakya", "phone": "9800000015", "langs": "English, Nepali, Bhasa", "bio": "Newar Mahavihara scholar of tantric iconography.", "p": { "kind": "Buddhist Scholar", "badge": "NEWAR MAHAVIHARA SCHOLAR", "place": "Patan Golden Temple • Valley", "specialty": "Tantric iconography, ancient Sanskrit manuscripts, Patan Chaitra heritage walk", "dakshina": "Academic Honorarium", "tradition": "Buddhist", "region": "Bagmati", "type": "Scholar", "language": "Nepali", "escort": 0, "remote": 1, "availability": "Available Tomorrow" } },
+    { "email": "atmananda@example.com", "name": "Swami Atmananda Giri", "phone": "9800000016", "langs": "Sanskrit, Hindi, English", "bio": "Advaita Vedantin guiding satsang at Devghat.", "p": { "kind": "Hindu Spiritual Guide", "badge": "ADVAITA VEDANTIN", "place": "Devghat Dham • Gandaki Sangam", "specialty": "Vedic Satsang, Pranayama for high altitudes, holy Sangam sacred bath rituals", "dakshina": "Voluntary Trust Seva", "tradition": "Hindu", "region": "Gandaki", "type": "Purohit", "language": "English", "escort": 0, "remote": 1, "availability": "Available Next Week" } }
+  ],
+  "guideReviews": [
+    { "guide": "guide@demo.com", "by": "vikram@example.com", "rating": 5, "text": "Calm, knowledgeable and on time. Explained every ritual step." },
+    { "guide": "guide@demo.com", "by": "tenzin@example.com", "rating": 5, "text": "Handled my elderly father with great care. Fixed price, no surprises." },
+    { "guide": "guide@demo.com", "by": "meenakshi@example.com", "rating": 4, "text": "Very respectful guide. Would book again for the next circuit." }
+  ],
+  "guideApps": [
+    { "id": "GA-1001", "name": "Pt. Narayan Acharya", "kind": "Vedic Purohit", "place": "Devghat", "email": "narayan@example.com", "phone": "9841000001", "langs": "Sanskrit, Nepali", "docs": "Guthi ID, lineage letter", "status": "Pending" },
+    { "id": "GA-1002", "name": "Lama Tsering Dorje", "kind": "Monastic Lama", "place": "Boudhanath", "email": "tsering@example.com", "phone": "9841000002", "langs": "Tibetan, English", "docs": "Monastery certificate", "status": "Pending" }
+  ],
+  "siteApps": [
+    { "id": "SA-1001", "name": "Gosaikunda Lake Shrine Committee", "tradition": "Hindu", "province": "Bagmati", "district": "Rasuwa", "manager": "Pasang Tamang", "email": "pasang@example.com", "phone": "9841000011", "reg": "GT-2291", "created": "2026-11-11", "status": "Pending" },
+    { "id": "SA-1002", "name": "Barahachhetra Temple Trust", "tradition": "Hindu", "province": "Koshi", "district": "Sunsari", "manager": "Ram Chaudhary", "email": "ram.c@example.com", "phone": "9841000012", "reg": "GT-1180", "created": "2026-11-08", "status": "Pending" }
+  ],
+  "team": [
+    { "name": "Pt. Vidyadhar Sharma", "role": "Head Priest", "phone": "9811111111" },
+    { "name": "Acharya Rameshwari", "role": "Vedic Purohit", "phone": "9822222222" },
+    { "name": "Pemba Nuru Sherpa", "role": "Pilgrim Escort", "phone": "9833333333" }
+  ],
+  "content": {
+    "circuit": [
+      { "id": "char-dham", "title": "Char Dham Nepal", "sub": "4 shrine hubs" },
+      { "id": "lumbini", "title": "Lumbini Buddhist Circuit", "sub": "UNESCO garden" },
+      { "id": "muktinath", "title": "Muktinath Saligram Route", "sub": "3,710m" },
+      { "id": "janakpur", "title": "Mithila Janakpur Parikrama", "sub": "Mithila trail" }
+    ],
+    "faq": [
+      { "id": "f1", "title": "Is this platform officially approved?", "sub": "Answer published" },
+      { "id": "f2", "title": "Where does my offering go?", "sub": "Answer published" }
+    ]
+  },
+  "circles": [
+    { "id": "shaivite", "name": "Shaivite Sadhana Circle", "topic": "Hindu pilgrimage", "base": 4200 },
+    { "id": "sangha", "name": "Tibetan Buddhist Sangha", "topic": "Buddhist heritage", "base": 3850 },
+    { "id": "mustang", "name": "Mustang & Kailash Yatris", "topic": "Himalayan journeys", "base": 2120 }
+  ],
+  "discussions": [
+    { "category": "Rituals & Customs", "type": "trending", "title": "What are the scriptural rules and customs protocols for carrying sacred Shaligram stones through airport security?", "body": "Natural Shaligram stones collected for personal worship do not require clearance if small and single. Wrap the sacred Shila in unstitched yellow silk (Pitambari) in carry-on luggage for spiritual sanctity.", "author": "Pt. Vidyadhar", "votes": 182, "action": "Join Conversation",
+      "replies": [ { "by": "Pt. Vidyadhar", "text": "Keep the item in your carry-on, wrapped in clean cloth, and carry a short note on its origin." }, { "by": "Karma Lama", "text": "Thank you for asking. Please also check your airline's rules on stones before travelling." } ] },
+    { "category": "Yatra Companions", "type": "companions", "trending": 1, "title": "Looking for 2 vegetarian pilgrims to share a 4WD Scorpio from Pokhara to Muktinath (Kartik Purnima)", "body": "Travelling for sacred snan and puja. Hired an experienced mountain driver. Round trip shared evenly (~$65 per person). Non-smoking, elder-friendly, satvik food halts along Beni.", "author": "Departing Nov 12", "votes": 46, "action": "View Itinerary" },
+    { "category": "Temple Accessibility", "type": "trending", "title": "Procedure for hiring verified Doli (sedan chair) and pony services for senior citizens at Ranipauwa", "body": "Standardized rates are pre-fixed by the Muktinath Temple Development Committee. Registered doli bearers carry photo ID badges and can be reserved via the sanctuary portal.", "author": "Community Guide", "votes": 312, "action": "Read Answers" },
+    { "category": "High-Altitude Advice", "type": "qa", "title": "How should first-time visitors prepare for the altitude at Muktinath?", "body": "Share practical preparation tips, acclimatization experiences and advice for a comfortable high-altitude pilgrimage.", "author": "Aarav K.", "votes": 89, "action": "Read Answers" },
+    { "category": "Rituals & Puja", "type": "qa", "title": "What is the significance of offering butter lamps at Boudhanath?", "body": "Looking for guidance on the meaning, timing and respectful etiquette of butter lamp offerings.", "author": "Tenzin C.", "votes": 64, "action": "Ask a Question" }
+  ]
+}

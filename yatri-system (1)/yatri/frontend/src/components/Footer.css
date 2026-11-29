@@ -1,0 +1,50 @@
+.ft { background: #2a0507; color: #fff; font-family: "Inter", sans-serif; }
+
+.ft-skyline {
+  height: 130px;
+  background: #f4f5f1 url("/images/footer-skyline.png") center bottom / auto 100% repeat-x;
+}
+
+.ft-main { width: min(1180px, 92%); margin: 0 auto; padding: 52px 0 26px; }
+
+.ft-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 40px;
+}
+
+.ft-logo { display: flex; align-items: center; gap: 10px; color: #fff; }
+.ft-logo-icon {
+  width: 34px; height: 34px; border-radius: 50%;
+  background: #8a1111; display: grid; place-items: center; flex-shrink: 0;
+}
+.ft-logo strong { display: block; font-family: "Playfair Display", Georgia, serif; font-weight: 500; font-size: 17px; line-height: 1.2; }
+.ft-logo small { display: block; color: #f2b24c; font-size: 11px; font-weight: 600; margin-top: 2px; }
+.ft-brand p { font-size: 11px; line-height: 1.7; color: #f0dcd8; max-width: 230px; margin: 14px 0 14px; }
+.ft-brand h6 { font-size: 11px; font-weight: 600; color: #f2b24c; margin-bottom: 10px; }
+.ft-social { display: flex; gap: 14px; }
+.ft-social a { color: #fff; display: grid; place-items: center; transition: color .2s, transform .2s; }
+.ft-social a:hover { color: #f2b24c; transform: translateY(-2px); }
+
+.ft-grid h5 { font-size: 12px; font-weight: 700; color: #f2b24c; margin-bottom: 14px; font-family: "Inter", sans-serif; }
+.ft-grid ul { list-style: none; padding: 0; }
+.ft-grid li { margin-bottom: 11px; }
+.ft-grid li a { font-size: 11px; color: #f4e6e2; transition: color .2s; }
+.ft-grid li a:hover { color: #f2b24c; }
+
+.ft-bottom {
+  margin-top: 56px; display: flex; justify-content: space-between;
+  align-items: center; gap: 12px; flex-wrap: wrap; font-size: 10.5px; color: #f4e6e2;
+}
+.ft-bottom span { display: flex; align-items: center; gap: 6px; }
+.ft-bottom div { display: flex; gap: 24px; }
+.ft-bottom a:hover { color: #f2b24c; }
+
+@media (max-width: 900px) {
+  .ft-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 560px) {
+  .ft-grid { grid-template-columns: 1fr; gap: 28px; }
+  .ft-skyline { height: 80px; }
+  .ft-bottom { flex-direction: column; align-items: flex-start; }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "moksha-yatra-backend",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "node --no-warnings src/server.js",
+    "dev": "node --no-warnings --watch src/server.js",
+    "seed": "node --no-warnings src/seed.js",
+    "test:payments": "node --no-warnings test/payments.test.mjs",
+    "test:api": "node --no-warnings test/api.test.mjs",
+    "test:capacity": "node --no-warnings test/capacity-refunds.test.mjs",
+    "test": "npm run test:api && npm run test:payments && npm run test:capacity && npm run test:platform && npm run test:email",
+    "migrate": "node --no-warnings src/migrate.js",
+    "backup": "node --no-warnings src/backup.js",
+    "restore": "node --no-warnings src/restore.js",
+    "seed:prod": "node --no-warnings src/seed.js --production",
+    "purge-demo": "node --no-warnings src/purge-demo.js",
+    "check": "node --no-warnings src/check-config.js",
+    "test:platform": "node --no-warnings test/platform.test.mjs",
+    "test:email": "node --no-warnings test/email.test.mjs"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.1",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^2.5.0"
+  },
+  "optionalDependencies": {
+    "nodemailer": "^10.6.1"
+  },
+  "devDependencies": {
+    "smtp-server": "^3.21.7"
+  }
+}

@@ -1,0 +1,749 @@
+{
+  "sites": [
+    {
+      "id": "pashupatinath",
+      "name": "Pashupatinath Temple",
+      "location": "Kathmandu, Bagmati",
+      "image": "/images/pashupatinath.jpg"
+    },
+    {
+      "id": "boudhanath",
+      "name": "Boudhanath Mahastupa",
+      "location": "Kathmandu, Bagmati",
+      "image": "/images/boudhanath.jpg"
+    },
+    {
+      "id": "janakpur",
+      "name": "Janaki Mandir",
+      "location": "Dhanusha, Madhesh",
+      "image": "/images/janaki.jpg"
+    },
+    {
+      "id": "muktinath",
+      "name": "Muktinath Temple",
+      "location": "Mustang, Gandaki",
+      "image": "/images/muktinath.jpg"
+    },
+    {
+      "id": "maya-devi",
+      "name": "Maya Devi Temple",
+      "location": "Rupandehi, Lumbini",
+      "image": "/images/lumbini.jpg"
+    },
+    {
+      "id": "manakamana",
+      "name": "Manakamana Temple",
+      "location": "Gorkha, Gandaki",
+      "image": "/images/manakamana.jpg"
+    },
+    {
+      "id": "dakshinkali",
+      "name": "Dakshinkali Temple",
+      "location": "Pharping, Bagmati",
+      "image": "/images/Dakshinkali.jpg"
+    },
+    {
+      "id": "tengboche",
+      "name": "Tengboche Gompa",
+      "location": "Solukhumbu, Koshi",
+      "image": "/images/tengboche.jpg"
+    }
+  ],
+  "users": [
+    {
+      "id": "U1",
+      "name": "Sudikshya Demo",
+      "email": "pilgrim@demo.com",
+      "password": "demo123",
+      "role": "pilgrim",
+      "phone": "9800000001",
+      "status": "Active",
+      "joined": "2026-03-14",
+      "country": "Nepal"
+    },
+    {
+      "id": "U2",
+      "name": "Hari Prasad (Site Manager)",
+      "email": "manager@demo.com",
+      "password": "demo123",
+      "role": "manager",
+      "phone": "9800000002",
+      "status": "Active",
+      "joined": "2026-02-02",
+      "siteId": "pashupatinath"
+    },
+    {
+      "id": "U3",
+      "name": "Platform Admin",
+      "email": "admin@demo.com",
+      "password": "demo123",
+      "role": "admin",
+      "phone": "9800000003",
+      "status": "Active",
+      "joined": "2026-01-01"
+    },
+    {
+      "id": "U4",
+      "name": "S. Meenakshi Sundaram",
+      "email": "meenakshi@example.com",
+      "password": "x",
+      "role": "pilgrim",
+      "phone": "9800000004",
+      "status": "Active",
+      "joined": "2026-05-21",
+      "country": "India"
+    },
+    {
+      "id": "U5",
+      "name": "Tenzin Choedon",
+      "email": "tenzin@example.com",
+      "password": "x",
+      "role": "pilgrim",
+      "phone": "9800000005",
+      "status": "Active",
+      "joined": "2026-06-02",
+      "country": "Nepal"
+    },
+    {
+      "id": "U6",
+      "name": "Vikram Patel",
+      "email": "vikram@example.com",
+      "password": "x",
+      "role": "pilgrim",
+      "phone": "9800000006",
+      "status": "Suspended",
+      "joined": "2026-06-18",
+      "country": "India"
+    },
+    {
+      "id": "U8",
+      "name": "Pt. Mukunda Devkota",
+      "email": "guide@demo.com",
+      "password": "demo123",
+      "role": "guide",
+      "phone": "9800000008",
+      "status": "Active",
+      "joined": "2026-02-20",
+      "langs": "Sanskrit, Nepali, Hindi",
+      "bio": "Vedic purohit at Muktinath and Kagbeni. Pitri Tarpana, Shraddha and satvik pilgrimage guidance.",
+      "available": true
+    },
+    {
+      "id": "U7",
+      "name": "Karma Lama (Site Manager)",
+      "email": "karma@example.com",
+      "password": "x",
+      "role": "manager",
+      "phone": "9800000007",
+      "status": "Active",
+      "joined": "2026-04-09",
+      "siteId": "boudhanath"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "BK-1001",
+      "email": "pilgrim@demo.com",
+      "siteId": "pashupatinath",
+      "service": "Rudrabhisheka Puja",
+      "date": "2026-12-02",
+      "people": 2,
+      "amount": 5000,
+      "status": "Confirmed",
+      "guide": "",
+      "created": "2026-11-10"
+    },
+    {
+      "id": "BK-1002",
+      "email": "pilgrim@demo.com",
+      "siteId": "muktinath",
+      "service": "Pitri Tarpana at Kagbeni",
+      "date": "2026-12-20",
+      "people": 3,
+      "amount": 10500,
+      "status": "Pending",
+      "guide": "Pt. Mukunda Devkota",
+      "created": "2026-11-12"
+    },
+    {
+      "id": "BK-1003",
+      "email": "pilgrim@demo.com",
+      "siteId": "boudhanath",
+      "service": "108 Butter Lamp Offering",
+      "date": "2026-09-11",
+      "people": 1,
+      "amount": 1500,
+      "status": "Completed",
+      "guide": "",
+      "created": "2026-09-01"
+    },
+    {
+      "id": "BK-1004",
+      "email": "meenakshi@example.com",
+      "siteId": "pashupatinath",
+      "service": "Evening Aarti Front Seat",
+      "date": "2026-11-25",
+      "people": 4,
+      "amount": 2000,
+      "status": "Pending",
+      "guide": "",
+      "created": "2026-11-13"
+    },
+    {
+      "id": "BK-1005",
+      "email": "tenzin@example.com",
+      "siteId": "pashupatinath",
+      "service": "Prasad Seva Dispatch",
+      "date": "2026-11-22",
+      "people": 1,
+      "amount": 1200,
+      "status": "Confirmed",
+      "guide": "",
+      "created": "2026-11-09"
+    },
+    {
+      "id": "BK-1006",
+      "email": "vikram@example.com",
+      "siteId": "pashupatinath",
+      "service": "Rudrabhisheka Puja",
+      "date": "2026-11-18",
+      "people": 2,
+      "amount": 5000,
+      "status": "Pending",
+      "guide": "",
+      "created": "2026-11-14"
+    },
+    {
+      "id": "BK-1007",
+      "email": "tenzin@example.com",
+      "siteId": "boudhanath",
+      "service": "108 Butter Lamp Offering",
+      "date": "2026-10-02",
+      "people": 2,
+      "amount": 3000,
+      "status": "Completed",
+      "guide": "",
+      "created": "2026-09-28"
+    }
+  ],
+  "services": [
+    {
+      "id": "S1",
+      "siteId": "pashupatinath",
+      "name": "Rudrabhisheka Puja",
+      "type": "Puja / Ritual",
+      "price": 2500,
+      "duration": "90 min",
+      "active": true
+    },
+    {
+      "id": "S2",
+      "siteId": "pashupatinath",
+      "name": "Evening Aarti Front Seat",
+      "type": "Darshan Token",
+      "price": 500,
+      "duration": "60 min",
+      "active": true
+    },
+    {
+      "id": "S3",
+      "siteId": "pashupatinath",
+      "name": "Prasad Seva Dispatch",
+      "type": "Prasad Seva",
+      "price": 1200,
+      "duration": "Delivery",
+      "active": true
+    },
+    {
+      "id": "S4",
+      "siteId": "boudhanath",
+      "name": "108 Butter Lamp Offering",
+      "type": "Puja / Ritual",
+      "price": 1500,
+      "duration": "45 min",
+      "active": true
+    },
+    {
+      "id": "S5",
+      "siteId": "muktinath",
+      "name": "Pitri Tarpana at Kagbeni",
+      "type": "Puja / Ritual",
+      "price": 3500,
+      "duration": "2 hrs",
+      "active": true
+    },
+    {
+      "id": "S6",
+      "siteId": "muktinath",
+      "name": "Dharmashala Night Stay",
+      "type": "Dharmashala Stay",
+      "price": 1800,
+      "duration": "1 night",
+      "active": true
+    },
+    {
+      "id": "S7",
+      "siteId": "janakpur",
+      "name": "Vivah Mandap Darshan",
+      "type": "Darshan Token",
+      "price": 300,
+      "duration": "45 min",
+      "active": true
+    },
+    {
+      "id": "S8",
+      "siteId": "maya-devi",
+      "name": "Guided Sacred Garden Walk",
+      "type": "Guided Visit",
+      "price": 2000,
+      "duration": "3 hrs",
+      "active": true
+    },
+    {
+      "id": "S9",
+      "siteId": "manakamana",
+      "name": "Cable Car + Puja Combo",
+      "type": "Puja / Ritual",
+      "price": 2200,
+      "duration": "Half day",
+      "active": true
+    },
+    {
+      "id": "S10",
+      "siteId": "dakshinkali",
+      "name": "Saturday Morning Puja",
+      "type": "Puja / Ritual",
+      "price": 1000,
+      "duration": "60 min",
+      "active": true
+    },
+    {
+      "id": "S11",
+      "siteId": "tengboche",
+      "name": "Monastery Prayer Session",
+      "type": "Guided Visit",
+      "price": 900,
+      "duration": "75 min",
+      "active": true
+    },
+    {
+      "id": "S12",
+      "siteId": "muktinath",
+      "name": "Sacred Shaligram & Charnamrit Kit",
+      "type": "Prasad Seva",
+      "price": 800,
+      "duration": "Delivery",
+      "active": true
+    },
+    {
+      "id": "S13",
+      "siteId": "boudhanath",
+      "name": "Stupa Blessing Sachet",
+      "type": "Prasad Seva",
+      "price": 900,
+      "duration": "Delivery",
+      "active": true
+    },
+    {
+      "id": "S14",
+      "siteId": "pashupatinath",
+      "name": "Maha Prasad Kit",
+      "type": "Prasad Seva",
+      "price": 800,
+      "duration": "Delivery",
+      "active": true
+    },
+    {
+      "id": "S15",
+      "siteId": "janakpur",
+      "name": "Mithila Khaja Prasad",
+      "type": "Prasad Seva",
+      "price": 900,
+      "duration": "Delivery",
+      "active": true
+    },
+    {
+      "id": "S16",
+      "siteId": "janakpur",
+      "name": "Dharmashala Night Stay",
+      "type": "Dharmashala Stay",
+      "price": 1200,
+      "duration": "1 night",
+      "active": true
+    },
+    {
+      "id": "S17",
+      "siteId": "maya-devi",
+      "name": "Dharmashala Night Stay",
+      "type": "Dharmashala Stay",
+      "price": 1000,
+      "duration": "1 night",
+      "active": true
+    },
+    {
+      "id": "S18",
+      "siteId": "pashupatinath",
+      "name": "Dharmashala Night Stay",
+      "type": "Dharmashala Stay",
+      "price": 1500,
+      "duration": "1 night",
+      "active": true
+    },
+    {
+      "id": "S19",
+      "siteId": "tengboche",
+      "name": "Monastery Guest Stay",
+      "type": "Dharmashala Stay",
+      "price": 1600,
+      "duration": "1 night",
+      "active": true
+    }
+  ],
+  "notifications": [
+    {
+      "id": "N1",
+      "role": "pilgrim",
+      "text": "Your Rudrabhisheka booking BK-1001 was confirmed.",
+      "time": "2 hours ago",
+      "read": false
+    },
+    {
+      "id": "N2",
+      "role": "pilgrim",
+      "text": "New reply on your question about altitude at Muktinath.",
+      "time": "Yesterday",
+      "read": false
+    },
+    {
+      "id": "N3",
+      "role": "pilgrim",
+      "text": "Kartik Purnima is approaching. Book early for Muktinath.",
+      "time": "3 days ago",
+      "read": true
+    },
+    {
+      "id": "N4",
+      "role": "manager",
+      "text": "3 new booking requests are waiting for approval.",
+      "time": "1 hour ago",
+      "read": false
+    },
+    {
+      "id": "N5",
+      "role": "manager",
+      "text": "A pilgrim left a 5-star review.",
+      "time": "Yesterday",
+      "read": true
+    },
+    {
+      "id": "N6",
+      "role": "admin",
+      "text": "2 guide registrations need verification.",
+      "time": "30 min ago",
+      "read": false
+    },
+    {
+      "id": "N8",
+      "role": "guide",
+      "text": "New guide request: Pitri Tarpana at Kagbeni (BK-1002).",
+      "time": "1 hour ago",
+      "read": false
+    },
+    {
+      "id": "N9",
+      "role": "guide",
+      "text": "Your guide profile was verified by the admin team.",
+      "time": "Last week",
+      "read": true
+    },
+    {
+      "id": "N7",
+      "role": "admin",
+      "text": "A community post was reported.",
+      "time": "Today",
+      "read": false
+    }
+  ],
+  "guideApps": [
+    {
+      "id": "GA1",
+      "name": "Pt. Narayan Acharya",
+      "kind": "Vedic Purohit",
+      "place": "Devghat",
+      "docs": "Guthi ID, lineage letter",
+      "status": "Pending"
+    },
+    {
+      "id": "GA2",
+      "name": "Lama Tsering Dorje",
+      "kind": "Monastic Lama",
+      "place": "Boudhanath",
+      "docs": "Monastery certificate",
+      "status": "Pending"
+    },
+    {
+      "id": "GA3",
+      "name": "Dawa Sherpa",
+      "kind": "Mountain Escort",
+      "place": "Gosainkunda",
+      "docs": "NMA license, first-aid card",
+      "status": "Approved"
+    }
+  ],
+  "siteApps": [
+    {
+      "id": "SA1",
+      "name": "Gosaikunda Lake Shrine Committee",
+      "manager": "Pasang Tamang",
+      "location": "Rasuwa, Bagmati",
+      "status": "Pending",
+      "submitted": "2026-11-11"
+    },
+    {
+      "id": "SA2",
+      "name": "Barahachhetra Temple Trust",
+      "manager": "Ram Chaudhary",
+      "location": "Sunsari, Koshi",
+      "status": "Pending",
+      "submitted": "2026-11-08"
+    },
+    {
+      "id": "SA3",
+      "name": "Swayambhunath Management",
+      "manager": "Sunil Shakya",
+      "location": "Kathmandu, Bagmati",
+      "status": "Approved",
+      "submitted": "2026-10-20"
+    }
+  ],
+  "reports": [
+    {
+      "id": "R1",
+      "target": "Post: Cheap guaranteed puja, DM me",
+      "reason": "Commercial touting",
+      "reporter": "Tenzin Choedon",
+      "status": "Open"
+    },
+    {
+      "id": "R2",
+      "target": "Comment by user Vikram Patel",
+      "reason": "Disrespectful language",
+      "reporter": "Anonymous",
+      "status": "Open"
+    },
+    {
+      "id": "R3",
+      "target": "Post: Looking for Muktinath companions",
+      "reason": "Spam",
+      "reporter": "Karma Lama",
+      "status": "Dismissed"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "RV1",
+      "email": "pilgrim@demo.com",
+      "siteId": "boudhanath",
+      "rating": 5,
+      "text": "Peaceful kora at dawn. Lamp offering was well organized.",
+      "date": "2026-09-12",
+      "reply": ""
+    },
+    {
+      "id": "RV2",
+      "email": "tenzin@example.com",
+      "siteId": "pashupatinath",
+      "rating": 5,
+      "text": "The priest explained every step of the puja clearly.",
+      "date": "2026-11-02",
+      "reply": "Thank you for your kind words."
+    },
+    {
+      "id": "RV3",
+      "email": "meenakshi@example.com",
+      "siteId": "pashupatinath",
+      "rating": 4,
+      "text": "Well run, a bit crowded on Saturday morning.",
+      "date": "2026-10-28",
+      "reply": ""
+    }
+  ],
+  "team": [
+    {
+      "id": "T1",
+      "name": "Pt. Vidyadhar Sharma",
+      "role": "Head Priest",
+      "status": "Active",
+      "phone": "9811111111"
+    },
+    {
+      "id": "T2",
+      "name": "Acharya Rameshwari",
+      "role": "Vedic Purohit",
+      "status": "Active",
+      "phone": "9822222222"
+    },
+    {
+      "id": "T3",
+      "name": "Pemba Nuru Sherpa",
+      "role": "Pilgrim Escort",
+      "status": "Active",
+      "phone": "9833333333"
+    }
+  ],
+  "content": {
+    "sites": [
+      {
+        "id": "pashupatinath",
+        "title": "Pashupatinath Temple",
+        "sub": "Kathmandu, Bagmati"
+      },
+      {
+        "id": "boudhanath",
+        "title": "Boudhanath Mahastupa",
+        "sub": "Kathmandu, Bagmati"
+      },
+      {
+        "id": "janakpur",
+        "title": "Janaki Mandir",
+        "sub": "Dhanusha, Madhesh"
+      },
+      {
+        "id": "muktinath",
+        "title": "Muktinath Temple",
+        "sub": "Mustang, Gandaki"
+      },
+      {
+        "id": "maya-devi",
+        "title": "Maya Devi Temple",
+        "sub": "Rupandehi, Lumbini"
+      },
+      {
+        "id": "manakamana",
+        "title": "Manakamana Temple",
+        "sub": "Gorkha, Gandaki"
+      },
+      {
+        "id": "dakshinkali",
+        "title": "Dakshinkali Temple",
+        "sub": "Pharping, Bagmati"
+      },
+      {
+        "id": "tengboche",
+        "title": "Tengboche Gompa",
+        "sub": "Solukhumbu, Koshi"
+      }
+    ],
+    "circuits": [
+      {
+        "id": "char-dham",
+        "title": "Char Dham Nepal",
+        "sub": "4 shrine hubs"
+      },
+      {
+        "id": "lumbini",
+        "title": "Lumbini Buddhist Circuit",
+        "sub": "UNESCO garden"
+      },
+      {
+        "id": "muktinath",
+        "title": "Muktinath Saligram Route",
+        "sub": "3,710m"
+      },
+      {
+        "id": "janakpur",
+        "title": "Mithila Janakpur Parikrama",
+        "sub": "Mithila trail"
+      }
+    ],
+    "faqs": [
+      {
+        "id": "f1",
+        "title": "Is this platform officially approved?",
+        "sub": "Answer published"
+      },
+      {
+        "id": "f2",
+        "title": "Where does my offering go?",
+        "sub": "Answer published"
+      }
+    ]
+  },
+  "audit": [
+    {
+      "id": "L1",
+      "time": "2026-11-15 09:12",
+      "actor": "admin@demo.com",
+      "action": "Approved site Swayambhunath Management"
+    },
+    {
+      "id": "L2",
+      "time": "2026-11-14 17:40",
+      "actor": "admin@demo.com",
+      "action": "Suspended user vikram@example.com"
+    },
+    {
+      "id": "L3",
+      "time": "2026-11-13 11:02",
+      "actor": "admin@demo.com",
+      "action": "Approved guide Dawa Sherpa"
+    }
+  ],
+  "saved": {
+    "pilgrim@demo.com": [
+      "pashupatinath",
+      "muktinath",
+      "maya-devi"
+    ]
+  },
+  "itineraries": [
+    {
+      "id": "I1",
+      "email": "pilgrim@demo.com",
+      "title": "Kartik Purnima at Muktinath",
+      "start": "2026-12-18",
+      "days": 5,
+      "stops": [
+        "Pokhara",
+        "Jomsom",
+        "Muktinath",
+        "Kagbeni"
+      ]
+    }
+  ],
+  "tourRequests": [
+    {
+      "id": "TR-1001",
+      "circuitId": "muktinath",
+      "circuit": "Muktinath Temple Tour Package",
+      "place": "Muktinath Temple",
+      "date": "2026-12-18",
+      "travelers": 3,
+      "duration": "6 days",
+      "transport": "Flight",
+      "name": "Sudikshya Demo",
+      "contact": "9800000001",
+      "email": "pilgrim@demo.com",
+      "status": "Contacted",
+      "created": "2026-11-12"
+    }
+  ],
+  "inquiries": [
+    {
+      "id": "IQ-1001",
+      "circuitId": "muktinath",
+      "circuit": "Muktinath Temple Tour Package",
+      "message": "Is wheelchair support available at Muktinath?",
+      "contact": "pilgrim@demo.com",
+      "email": "pilgrim@demo.com",
+      "status": "New",
+      "created": "2026-11-13"
+    }
+  ],
+  "closedDates": [],
+  "settings": {
+    "platformFee": 5,
+    "maintenance": false,
+    "currency": "NPR"
+  }
+}

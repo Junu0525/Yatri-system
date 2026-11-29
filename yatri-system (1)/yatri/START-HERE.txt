@@ -1,0 +1,27 @@
+DIGITAL RELIGIOUS TOURISM (Moksha Yatra) - how to run
+
+Needs Node 22.13 or newer.
+
+1) Backend   (terminal 1)
+   cd backend
+   npm install
+   npm run seed       (only the first time - creates moksha.db with demo data)
+   npm run dev        -> http://localhost:4000
+
+2) Frontend  (terminal 2)
+   cd frontend
+   npm install
+   npm run dev        -> http://localhost:5173
+
+Demo logins (development only): admin@demo.com / manager@demo.com / ... with password demo123
+Before going live: follow backend/docs/GO-LIVE.md (real JWT_SECRET, SMTP email, remove demo accounts).
+
+What is new in this version
+- Login page has a short welcome message panel.
+- "Site Manager" on Create Account makes a normal account and opens the Site Manager dashboard.
+  The sidebar has a "List Your Site" item until the site is approved. Until then the other pages show
+  empty and switched off (with a note on top); they switch on after an admin approves the site.
+- Messages: pilgrims, guides and site managers can chat with each other from their own dashboard
+  (menu item "Messages"). The guides' old inbox is now called "Inquiries".
+  Who can start a chat: pilgrim -> guides and listed site managers; guide -> site managers and pilgrims who
+  booked that guide; site manager -> guides and pilgrims who booked at the site. Anyone can reply in a chat.
